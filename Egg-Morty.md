@@ -4,11 +4,11 @@
 
 
 
-|            Egg Morty          |  #081 |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+|Egg Morty      | 
+| ------------- |
+| col 3 is      |
+| col 2 is      |
+| zebra stripes | 
 
 
 
