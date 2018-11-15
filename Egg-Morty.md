@@ -6,7 +6,7 @@
 
 |Egg Morty      | 
 | ------------- |
-| col 3 is      |
+|BASIC INFORMATION   |
 | col 2 is      |
 | zebra stripes | 
 
