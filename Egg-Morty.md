@@ -4,11 +4,12 @@
 
 
 
-|Egg Morty      | 
-| ------------- |
-| <-- ![](https://github.com/Hkoisumi/Markdown/blob/master/Sources/PM-icon-081.png) --> |
-|   BASIC INFORMATION     |
-| zebra stripes | 
+|Egg Morty **#081**     | 
+| :-------------: |
+|     [<--](http://rickandmorty.wikia.com/wiki/Mascot_Morty) ![](https://github.com/Hkoisumi/Markdown/blob/master/Sources/PM-icon-081.png) --> |
+|   **BASIC INFORMATION**     |
+| TYPE: ![](https://github.com/Hkoisumi/Markdown/blob/master/Sources/PM_Rock.png)**ROCK**  | 
+|     **Evolutionary Line**                           |
 
 
 
