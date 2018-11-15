@@ -6,8 +6,8 @@
 
 |Egg Morty      | 
 | ------------- |
-|BASIC INFORMATION   |
-| --------      |
+| <-- ![](https://github.com/Hkoisumi/Markdown/blob/master/Sources/PM-icon-081.png) --> |
+|   BASIC INFORMATION     |
 | zebra stripes | 
 
 
