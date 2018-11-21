@@ -6,7 +6,7 @@
 
 |Egg Morty **#081**     | 
 | :-------------: |
-|     [<--](http://rickandmorty.wikia.com/wiki/Mascot_Morty) ![](https://github.com/Hkoisumi/Markdown/blob/master/Sources/PM-icon-081.png) --> |
+|     [<--](http://rickandmorty.wikia.com/wiki/Mascot_Morty) ![](https://github.com/Hkoisumi/Markdown/blob/master/Sources/PM-icon-081.png) [-->](https://github.com/Hkoisumi/Markdown/wiki/The-One-True-Morty) |
 |   **BASIC INFORMATION**     |
 | TYPE: ![](https://github.com/Hkoisumi/Markdown/blob/master/Sources/PM_Rock.png)**ROCK**  | 
 |     **Evolutionary Line**                           |
