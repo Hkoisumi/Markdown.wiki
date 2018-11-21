@@ -6,7 +6,7 @@ Pagina 02
 
 |The One True Morty **#082**     | 
 | :-------------: |
-|     |
+| [<--](https://github.com/Hkoisumi/Markdown/wiki/Egg-Morty)  ![](https://github.com/Hkoisumi/Markdown/blob/master/Sources/PM082.png) [-->](http://rickandmorty.wikia.com/wiki/V_Neck_Morty)   |
 |   **BASIC INFORMATION**     |
 | TYPE: ![](https://github.com/Hkoisumi/Markdown/blob/master/Sources/PM_Rock.png)**ROCK**  | 
 |     **Evolutionary Line**                           |
