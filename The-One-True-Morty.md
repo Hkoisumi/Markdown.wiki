@@ -1,4 +1,3 @@
-Pagina 02
 >This Morty is believed, by some, to be the One True Morty. - In-Game Description
 
 **The One True Morty** is a version of _Morty Smith_ in _Pocket Mortys_ and the 82nd Morty in the Morty Deck. It can only be aquired by evolving _Egg Morty_ to level 20.
