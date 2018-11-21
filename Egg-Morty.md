@@ -10,6 +10,8 @@
 |   **BASIC INFORMATION**     |
 | TYPE: ![](https://github.com/Hkoisumi/Markdown/blob/master/Sources/PM_Rock.png)**ROCK**  | 
 |     **Evolutionary Line**                           |
+|   ![](https://github.com/Hkoisumi/Markdown/blob/master/Sources/PM-icon-081.png) -->  ![](https://github.com/Hkoisumi/Markdown/blob/master/Sources/PM082.png)   |                                              
+
 
 
 
