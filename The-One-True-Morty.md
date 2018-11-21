@@ -3,6 +3,8 @@ Pagina 02
 
 **Egg Morty** is a character from _Pocket Mortys_. This Morty is obtained from Masy Kallerax's quest, _New Chef in the Rickchen_. It evolves into the **One True Morty** once it reaches Level 20.
 
+**The One True Morty** is a version of _Morty Smith_ in _Pocket Mortys_ and the 82nd Morty in the Morty Deck. It can only be aquired by evolving Egg Morty to level 20.
+
 
 
 |Egg Morty **#081**     | 
